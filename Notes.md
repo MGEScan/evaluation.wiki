@@ -4,6 +4,7 @@ Failure log
 2. translate compile error
 3. chr2L.fa is only acceptable?
 4. d.pulex is scaffold - needs to be divided.
+5. translate is broken - mysubstr is adding a wrong character 'H' e.g. ACTH
 
 
 testing log
