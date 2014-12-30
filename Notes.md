@@ -1,4 +1,5 @@
 Task
+
 1. run mgescan at silo.cs.indiana.edu:38080 
 2. comparing the differences between outputs/ outputs-new/ 
 3. multiple fa input files at galaxy
