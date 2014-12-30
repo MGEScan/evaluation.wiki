@@ -1,3 +1,9 @@
+Task
+1. run mgescan at silo.cs.indiana.edu:38080 
+2. comparing the differences between outputs/ outputs-new/ 
+3. multiple fa input files at galaxy
+4. installation mgescan at any platform.
+
 Failure log
 
 1. missing hmmsearch 2.0 path
@@ -11,4 +17,8 @@ testing log
 
 1. d. melanogaster
    download chr2L.fa: ftp://ftp.ensembl.org/pub/release-78/fasta/drosophila_melanogaster/dna/Drosophila_melanogaster.BDGP5.dna.chromosome.2L.fa.gz
+2. s. purpuratus
+3. d. pulex
+4. C. intestinalis
+
  
