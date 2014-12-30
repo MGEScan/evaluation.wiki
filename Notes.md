@@ -12,6 +12,7 @@ Failure log
 3. chr2L.fa is only acceptable?
 4. d.pulex is scaffold - needs to be divided.
 5. translate is broken - mysubstr is adding a wrong character 'H' e.g. ACTH
+6. /scratch/lee212/input required
 
 
 testing log
