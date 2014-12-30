@@ -23,4 +23,7 @@ testing log
 3. d. pulex
 4. C. intestinalis
 
- 
+Notes
+
+1. too many outputs from galaxy?
+   - gff3 is enough for ltr and nonltr
