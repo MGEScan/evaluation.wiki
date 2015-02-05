@@ -1,1 +1,1 @@
-hmmsearch2
+[hmmsearch2](hmmsearch2)
