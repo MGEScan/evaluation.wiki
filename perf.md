@@ -8,7 +8,16 @@ Metric
 * hmm version
 * file system?
 * Run 3 times and get average
+* sequential/parallel execution
 
+Environment
+------------
+
+* four input genomes: /nobackup/
+* MGEScan 1
+* MGEScan 2
+* outputs: /nobackup/test-results/mgescan1
+* outputs: /nobackup/test-results/mgescan2
 
 Results
 --------
