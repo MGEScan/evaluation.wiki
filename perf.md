@@ -24,3 +24,8 @@ Results
 * [hmmsearch2](hmmsearch2) 137 secs
 * [hmmsearch3](hmmsearch3) 22 secs
 * [hmmsearch3 at Darwin](hmmsearch3_darwin) 20 secs
+
+MPI Test
+--------
+* chr2L.fa - single node: 28 secs
+* chr2L.fa - 2 mpi nodes: 29 secs
