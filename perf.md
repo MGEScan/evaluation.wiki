@@ -27,5 +27,5 @@ Results
 
 MPI Test
 --------
-* chr2L.fa - single node: 28 secs
+* [chr2L.fa](chr2l_mpi) - single node: 28 secs
 * chr2L.fa - 2 mpi nodes: 29 secs
