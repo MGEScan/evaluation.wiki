@@ -2,7 +2,7 @@ Installation Test
 ===============================================================================
 
 .. list-table:: Installation Test
-   :widths: 15 10 30
+   :widths: 10 10 10 10
    :header-rows: 1
 
    * - O/S
