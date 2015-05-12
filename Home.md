@@ -1,1 +1,1 @@
-This is for development purpose only.
+This wiki is for development purposes only.
