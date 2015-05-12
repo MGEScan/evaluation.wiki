@@ -26,6 +26,7 @@ Result Verification
 
 * Output Check
 * Genome Browser Check
+  - requires database to display outputs in genome browsers
 
 Cloud (AWS EC2) Test
 -------------------------------------------------------------------------------
