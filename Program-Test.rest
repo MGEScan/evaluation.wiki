@@ -1,4 +1,28 @@
 MGEScan Program Test
 ===============================================================================
 
+Installation
+-------------------------------------------------------------------------------
+
 * `Installation Test <Installation>`_
+* Start Web Test
+* Web Login Test (port 38080)
+
+Configuration
+-------------------------------------------------------------------------------
+
+* User Creation Test
+* Admin Account
+*
+
+Program Run
+-------------------------------------------------------------------------------
+
+* `Data Input Test <DataInput>`_
+* MGEScan Tool Test
+
+Result Verification
+-------------------------------------------------------------------------------
+
+* Output Check
+* Genome Browser Check
