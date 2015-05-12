@@ -1,0 +1,4 @@
+MGEScan Program Test
+===============================================================================
+
+* `Installation Test <installation.html>`_
