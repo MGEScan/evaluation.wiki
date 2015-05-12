@@ -26,3 +26,14 @@ Result Verification
 
 * Output Check
 * Genome Browser Check
+
+Cloud (AWS EC2) Test
+-------------------------------------------------------------------------------
+ 
+* Image check
+
+Galaxy Public Workflow Test
+-------------------------------------------------------------------------------
+
+* Workflow Test
+* Toolset Test
